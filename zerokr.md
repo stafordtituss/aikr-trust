@@ -1,7 +1,7 @@
 # Zero-knowledge proofs and knowledge representation of trust
 
 **Status:** Draft technical note, open for discussion and comments
-**Date:** 1 December 2026
+**Date:** 15 December 2026
 **Editor:** Paola Di Maio, AIKR CG
 **Parent document:** [KR of Trust (kroftrust.md)](kroftrust.md). This note belongs to the KR of Trust work and is offered to the Trust KR task force.
 **How to comment:** open an issue or pull request against this file in [w3c-cg/aikr-trust](https://github.com/w3c-cg/aikr-trust), or post to public-aikr with the tag `[zkkr]`.
