@@ -3,7 +3,7 @@
 **Status:** Draft technical note, open for discussion and comments
 **Date:** 15 December 2026
 **Editor:** Paola Di Maio, AIKR CG
-**Parent document:** [KR of Trust (kroftrust.md)](kroftrust.md). This note belongs to the KR of Trust work and is offered to the Trust KR task force.
+**Parent document:** [KR of Trust (trust/kroftrust.md)](trust/kroftrust.md). This note belongs to the KR of Trust work and is offered to the Trust KR task force.
 **How to comment:** open an issue or pull request against this file in [w3c-cg/aikr-trust](https://github.com/w3c-cg/aikr-trust), or post to public-aikr with the tag `[zkkr]`.
 
 ---
@@ -90,6 +90,7 @@ These would extend the AI Agent Trust Record fields (mandate, authority, policy,
 - Should `assuranceType` sit in the core KRT vocabulary or in a ZK extension?
 - How should a trust record show a field as `provenPredicate` in the trust visualiser?
 - Which of the agent trust protocols mapped in the Agentic Trust Initiative Explorer already use selective disclosure or ZKPs, and how do they label assurance?
+  - One example: the W3C ATP CG [Privacy-First Interaction draft](https://w3c-cg.github.io/atp/specs/atp-privacy/), an early unofficial Community Group draft, covers selective disclosure through Merkle membership and separately describes experimental zero-knowledge range proofs, pending cryptographic review.
 - What evidence, other than ZKPs, should the record require for claims of absence such as "no activity outside mandate"?
 - Should safe-reasoning checks (inference leakage) be part of guidance for publishing trust records?
 
